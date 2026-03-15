@@ -29,7 +29,7 @@ Reference: Conceptual design principles from engineering design methodology.
 
 <img width="1536" height="1024" alt="ChatGPT Image Mar 15, 2026, 11_47_30 AM" src="https://github.com/user-attachments/assets/daf732d0-ed68-496b-98a8-3db482b76724" />
 
-## 2.3
+## 2.3 Function Clustering 
 <img width="1536" height="1024" alt="ChatGPT Image Mar 15, 2026, 11_50_31 AM" src="https://github.com/user-attachments/assets/f3b89c6a-ee22-4f97-8f09-44d0681470ce" />
  Function Clustering
 
