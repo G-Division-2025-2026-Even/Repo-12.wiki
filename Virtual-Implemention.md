@@ -8,8 +8,8 @@
 <img width="1536" height="1024" alt="WhatsApp Image 2026-06-10 at 14 47 56" src="https://github.com/user-attachments/assets/ea155a1f-fd00-45fe-89b4-43617ed2fc8d" />
 ## 6.3 flow chart
 <img width="1024" height="1536" alt="WhatsApp Image 2026-06-10 at 14 44 26" src="https://github.com/user-attachments/assets/3c10ab09-99c7-45bf-a789-f5f45726cdce" />
-## bill of material
-# 6.5 Bill of Materials
+
+## 6.4 Bill of Materials
 
 | Sl.No | Part Name | Specifications | Quantity |
 |--------|-----------|---------------|----------|
