@@ -11,33 +11,32 @@
 
 ## 6.4 Bill of Materials
 
+# 6.5 Bill of Materials
+
 | Sl.No | Part Name | Specifications | Quantity |
 |--------|-----------|---------------|----------|
 | 1 | ESP32 Development Board | Dual-core MCU, Wi-Fi & Bluetooth, Operating Voltage: 3.3V | 1 |
-| 2 | Micro Servo Motor (SG90) | Operating Voltage: 4.8V–6V, Torque: 1.8 kg-cm | 1 |
-| 3 | Stepper Driver (A4988/DRV8825) | Input Voltage: 8V–35V, Adjustable Current Control | 2 |
-| 4 | Stepper Motor (NEMA 17) | 1.8° Step Angle, 12V, Holding Torque: 3–4 kg-cm | 2 |
-| 5 | SMPS Power Supply | 12V DC, 5A Output | 1 |
-| 6 | USB Cable | USB Type-C / Micro USB (as required by ESP32) | 1 |
-| 7 | Breadboard | Large Size | 1 |
-| 8 | Jumper Wires | Male-Male, Male-Female Assorted Pack | 1 Set |
-| 9 | Header Pins | Break-Away Male Headers | 1 Pack |
-| 10 | GT2 Timing Belt | 6 mm Width, 2 m Length | 1 |
-| 11 | GT2 Pulley | 20 Teeth, 5 mm Bore | 2 |
-| 12 | Idler Pulley | GT2 Compatible | 2 |
-| 13 | MGN12 Linear Rail | Length: 350–400 mm | 2 |
-| 14 | MGN12 Linear Rail | Length: 250 mm | 1 |
-| 15 | MGN12H Carriage Block | Compatible with MGN12 Rails | 3 |
-| 16 | Pen Holder | Adjustable Pen Mount | 1 |
-| 17 | Motor Mounts | NEMA 17 Compatible | 2 |
-| 18 | Belt Clamps | GT2 Belt Holder | 2 |
-| 19 | Base Plate | MDF/Acrylic Sheet (220 × 310 mm) | 1 |
-| 20 | Aluminum Frame | 2020 Aluminum Extrusion (320 × 400 mm) | 1 Set |
-| 21 | Buck Converter | 12V to 5V DC-DC Converter | 1 |
-| 22 | Capacitor | 100µF, 25V Electrolytic Capacitor | 2 |
-| 23 | Screws and Nuts | M3/M5 Assorted Fasteners | 1 Set |
-| 24 | Limit Switch | End-stop Micro Switch | 2 |
+| 2 | DC Motor | 12V DC Geared Motor, 100–300 RPM | 2 |
+| 3 | Motor Driver (L298N) | Dual H-Bridge Motor Driver Module | 1 |
+| 4 | Power Supply | 12V DC, 2A–5A Output | 1 |
+| 5 | USB Cable | Compatible with ESP32 | 1 |
+| 6 | Breadboard | Large Size | 1 |
+| 7 | Jumper Wires | Male-Male, Male-Female Assorted Pack | 1 Set |
+| 8 | GT2 Timing Belt | 6 mm Width, 2 m Length | 1 |
+| 9 | GT2 Pulley | Compatible with Motor Shaft | 2 |
+| 10 | Idler Pulley | GT2 Compatible | 2 |
+| 11 | Linear Rail | Length: 300–400 mm | 2 |
+| 12 | Linear Carriage Block | Compatible with Linear Rail | 2 |
+| 13 | Pen Holder | Adjustable Pen Mount | 1 |
+| 14 | Base Plate | MDF/Acrylic Sheet | 1 |
+| 15 | Aluminum Frame | 2020 Aluminum Extrusion | 1 Set |
+| 16 | Wires and Connectors | Electrical Connections | 1 Set |
+| 17 | Screws and Nuts | M3/M5 Assorted Fasteners | 1 Set |
+| 18 | Limit Switch (Optional) | End-stop Switch | 2 |
 
+## Total Assembly
+
+The Spirograph Drawing System consists of two DC motors, an ESP32 controller, an L298N motor driver, linear rails, belts, and a pen holder mechanism. The ESP32 controls the DC motors through the motor driver to generate geometric and artistic patterns on paper.
 ## Total Assembly
 
 The Spirograph Drawing System consists of an ESP32 controller, NEMA 17 stepper motors, GT2 belt transmission, linear rails, and a servo-operated pen mechanism. These components work together to generate accurate geometric and artistic patterns on paper.
