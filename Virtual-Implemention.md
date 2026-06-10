@@ -34,9 +34,4 @@
 | 17 | Screws and Nuts | M3/M5 Assorted Fasteners | 1 Set |
 | 18 | Limit Switch (Optional) | End-stop Switch | 2 |
 
-## Total Assembly
-
-The Spirograph Drawing System consists of two DC motors, an ESP32 controller, an L298N motor driver, linear rails, belts, and a pen holder mechanism. The ESP32 controls the DC motors through the motor driver to generate geometric and artistic patterns on paper.
-## Total Assembly
-
-The Spirograph Drawing System consists of an ESP32 controller, NEMA 17 stepper motors, GT2 belt transmission, linear rails, and a servo-operated pen mechanism. These components work together to generate accurate geometric and artistic patterns on paper.
+## 6.5 circit diagram
