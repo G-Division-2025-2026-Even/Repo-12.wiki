@@ -8,4 +8,12 @@ Emobodied Energy Calculations
 | **DC Drive Motors** | Pre-fabricated | — | 0.150 | 3 | 0.450 | 140 | **63.00** |
 | **Control Electronics** | Board Assemblies | — | 0.120 | 1 | 0.120 | 350 | **42.00** |
 | **Hardware (Bolts/Clamps)** | Assorted Steel | — | 0.005 | 20 | 0.100 | 85 | **8.50** |
-| **Grand Total** | | | | | | | **251.77** |
+| **Gr Total** | | | | | | | and Total** | | | | | | | **251.77** |
+
+## Material Justification
+
+### Foam Sheet
+Foam sheet is used for prototyping and model construction because it is lightweight, inexpensive, and easy to cut and shape. It provides sufficient strength for demonstrating the design while reducing the overall weight of the system. Foam sheets are also useful for quickly modifying and testing different layouts during development.
+
+### Acrylic Sheet
+Acrylic sheet is used as a structural and mounting material because it is lightweight, durable, and has good dimensional stability. It provides a smooth and rigid surface for mounting components such as motors, controllers, and drawing mechanisms. Acrylic is also transparent, aesthetically appealing, and easy to machine using common fabrication tools.
