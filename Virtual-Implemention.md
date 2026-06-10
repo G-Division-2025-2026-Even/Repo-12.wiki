@@ -1,6 +1,6 @@
 ## 6.1 2D Sketches of all parts
-<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/36c59e30-59fa-4b39-8fd9-69bff2e15ed0" />
-<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/34067ed0-2803-4585-be0e-256bdd27b212" />
+<img width="1200" height="600" alt="image" src="https://github.com/user-attachments/assets/36c59e30-59fa-4b39-8fd9-69bff2e15ed0" />
+<img width="1200" height="600" alt="image" src="https://github.com/user-attachments/assets/34067ed0-2803-4585-be0e-256bdd27b212" />
 
 ## 6.2 3D modelling
 ## screw
