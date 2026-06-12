@@ -38,3 +38,6 @@
 | 18 | Limit Switch (Optional) | End-stop Switch | 2 |
 
 ## 6.5 circit diagram
+<img width="566" height="383" alt="image" src="https://github.com/user-attachments/assets/d7c86f48-15c7-495e-8ac9-631e2c9e1c4c" />
+
+
